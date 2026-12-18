@@ -1,0 +1,14 @@
+stakeholder 1:customer
+role:registers,logs in,searches movies and books tickets online.
+
+stakeholder 2:admin
+role:manges users,movies,theaters,and booking details.
+
+stakeholder 3:theatre mangager
+role:manages theatre information,screen and shoot timings.
+ 
+stakeholder 4:payment gateway
+role:processes online,payment security.
+
+stakeholder 5:movie distributor
+role:provides movie details
